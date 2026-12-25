@@ -3,21 +3,17 @@ header:
 repos:
   bitbake:
     branch: '2.18'
-    commit: 0ad6c1c34a5e07a5f8dd66ab248c1e7b37b69fa9
+    commit: 6e260eb6ab1631607ea414d9ff8ede1155faa5d9
     url: https://github.com/openembedded/bitbake
   meta-qcom:
     branch: wrynose
-    commit: b094cfccc192d8e02809bf87c6dd9c76bcf31330
+    commit: 6495e805af873e408145db1538a67dcd950b1c55
     url: https://github.com/qualcomm-linux/meta-qcom
   oe-core:
     branch: wrynose
-    commit: ef022bf82d79015802309d14c28b13373ebe53f5
+    commit: 16a03ed6c2db2fa1d7edac4f288a74958a00eb9f
     url: https://github.com/openembedded/openembedded-core
   meta-lts-mixins:
     branch: wrynose/linux-firmware
-    commit: 71dfb81bd98f59ca2127d39b100ecbb8ce1e0ba3
-    patches:
-      shirka-wlan-fw:
-        path: patches/linux-firmware-mixin/0001-linux-firmware-backport-shikra-wlan-firmware-support.patch
-        repo: meta-qcom
+    commit: fcfc28dc7b71da5de548d1069a422a682afd2c1e
     url: https://git.yoctoproject.org/meta-lts-mixins
